@@ -17,35 +17,11 @@
     "do_3h_od_poznania": "tak",
     "url": "https://rozwijamy.eu/strona-glowna/",
     "pierwsze_wykrycie": "2026-08-19",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "bfe30b1e24ac4a92d833023d1f9577e256e563a93327ea2fe8f3de8f01e01621",
     "status_operatora": false
-  },
-  {
-    "id": "3595b33d333c5966",
-    "tytul": "Nabór wniosków z Krajowego Funduszu Szkoleniowego 2026",
-    "program": "KFS",
-    "status": "aktywny",
-    "region": "wielkopolskie",
-    "operator": "PUP Słupca",
-    "data_od": "2026-11-24",
-    "data_do": "2026-12-03",
-    "dofinansowanie_proc": null,
-    "kwota_max": null,
-    "typ_firmy": "do weryfikacji",
-    "bur": "tak",
-    "nabor_ciagly": false,
-    "status_operatora": false,
-    "wiarygodnosc": "wysoka",
-    "do_3h_od_poznania": "tak",
-    "url": "https://slupca.praca.gov.pl/strona-glowna/-/asset_publisher/ULr9M4U6OIB8/content/nabor-wnioskow-z-krajowego-funduszu-szkoleniowego-2026-2?p_r_p_assetEntryId=70731746",
-    "pierwsze_wykrycie": "2026-11-06",
-    "ostatnia_weryfikacja": "2026-12-03",
-    "nowy": false,
-    "zmieniony": false,
-    "content_hash": "b6b4306d9f9b911facccb8c0f506a132b9693e087847e81a3ba7997586fbef46"
   },
   {
     "id": "659dc9b6e1794011",
@@ -66,7 +42,7 @@
     "do_3h_od_poznania": "tak",
     "url": "https://arrkonin.org.pl/oferta/uslugi-rozwojowe/",
     "pierwsze_wykrycie": "2026-11-24",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "70ae9f7ee3982b46a9197bddc6633e01a788fcce2105f6785ca09d0088d09025"
@@ -90,7 +66,7 @@
     "do_3h_od_poznania": "nie",
     "url": "https://psf4.wst.pl/nabor-9/",
     "pierwsze_wykrycie": "2026-11-17",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "8da442ec60e87276d9342e0e9275097c5255003bf931ba4cc80788cd08d230b7"
@@ -114,7 +90,7 @@
     "do_3h_od_poznania": "tak",
     "url": "https://pleszew.praca.gov.pl/-/nabor-wnioskow-o-przyznanie-srodkow-krajowego-funduszu-szkoleniowego-kfs-na-finansowanie-kosztow-ksztalcenia-ustawicznego-4",
     "pierwsze_wykrycie": "2026-10-14",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "8ea6ce882464e7988b215e0c85e8b533fbf4f5fe9a91d5053feb4b4baeb7bdc8"
@@ -138,7 +114,7 @@
     "do_3h_od_poznania": "nie",
     "url": "https://ostroda.praca.gov.pl/strona-glowna/-/asset_publisher/wKjrGptZH3Jd/content/krajowy-fundusz-szkoleniowy-trzeci-nabor-wnioskow-w-dniach-01-07-wrzesnia-2026?p_r_p_assetEntryId=68049195",
     "pierwsze_wykrycie": "2026-11-24",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "7954021ae39cc09a5847330496f7e4fa641e99d8a0c44351a5167fe3a4a7971e"
@@ -162,7 +138,7 @@
     "do_3h_od_poznania": "tak",
     "url": "https://rypin.praca.gov.pl/strona-glowna/-/asset_publisher/zDXp7uGesMuB/content/ogloszenie-o-v-naborze-wnioskow-o-przyznanie-srodkow-kfs-w-2026-r.?p_r_p_assetEntryId=71223007",
     "pierwsze_wykrycie": "2026-11-24",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "63f0cef0416c30f2a8b574c134b94b8742bf49b810e7de3d0d20dc4685505751"
@@ -186,7 +162,7 @@
     "do_3h_od_poznania": "nie",
     "url": "https://ostroda.praca.gov.pl/strona-glowna/-/asset_publisher/wKjrGptZH3Jd/content/krajowy-fundusz-szkoleniowy-czwarty-nabor-wnioskow-w-dniach-16-20-listopada-2026?p_r_p_assetEntryId=70395014",
     "pierwsze_wykrycie": "2026-11-24",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "9c3876c7fc43f1187f809d61387f856c736e35a3491b32e3ef33da76709ce231"
@@ -209,7 +185,7 @@
     "do_3h_od_poznania": "tak",
     "url": "https://inkubator.kalisz.pl/finansujemy/dofinansowania-do-szkolen/subregion-kaliski-inwestuje-w-kadry-nowa-edycja-2024/",
     "pierwsze_wykrycie": "2026-08-19",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "20f162df3185c14e21a40e6c76b555f50cd09159b2973787cf5f4587a8a8b668",
@@ -234,7 +210,7 @@
     "do_3h_od_poznania": "tak",
     "url": "https://www.lubuskiebony.pl/files/documentation/3191105688/regulamin-naboru-i-uczestnictwa-w-projekcie-wersja-obowiazujaca-od-18-lutego-2026-r.pdf",
     "pierwsze_wykrycie": "2026-08-19",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "c94de87b22aa65f3b515e59e688a5c2fd58b746aa7a95ef810c6c3a493d5adad"
@@ -258,7 +234,7 @@
     "do_3h_od_poznania": "nie",
     "url": "https://dyrektywaeaa.certes.pl/rekrutacja/",
     "pierwsze_wykrycie": "2026-08-19",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "85b29deca776176db3c1ddf474a2e6bbd7b2c476f279243217ef334a76f89fc8"
@@ -282,9 +258,9 @@
     "do_3h_od_poznania": "nie",
     "url": "https://goz.inse.pl/aktualnosci/",
     "pierwsze_wykrycie": "2026-08-19",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
-    "zmieniony": true,
+    "zmieniony": false,
     "content_hash": "ee84ef7687ada296e15df299c1c5f1651d773390246a09ec0c0c1dd2f9acbb30"
   },
   {
@@ -306,7 +282,7 @@
     "do_3h_od_poznania": "tak",
     "url": "https://wagrowiec.praca.gov.pl/strona-glowna/-/asset_publisher/fmagGT1YR1IU/content/harmonogram-naboru-wnioskow-na-formy-pomocy-pazdziernik-2026-roku?p_r_p_assetEntryId=70620656",
     "pierwsze_wykrycie": "2026-11-04",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "e9e0c1284d54e06f65f48637778a879e3a04637372dacaebf0be98e53e39658e"
@@ -330,7 +306,7 @@
     "do_3h_od_poznania": "nie",
     "url": "https://dyrektywaeaa.pl/rekrutacja/",
     "pierwsze_wykrycie": "2026-08-19",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "406475390dfbfa8e480f570d9fe20bf5c6ff9273be1f06ccbbd2e956925f10d3"
@@ -354,7 +330,7 @@
     "do_3h_od_poznania": "częściowo",
     "url": "https://bialogard.praca.gov.pl/strona-glowna/-/asset_publisher/ZvwkDPbe0N0k/content/informacja-o-planowanym-naborze-wnioskow-o-finansowanie-dzialan-ze-srodkow-kfs-krajowego-funduszu-szkoleniowego-?p_r_p_assetEntryId=61399028",
     "pierwsze_wykrycie": "2026-08-21",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "c6b3f8f059f0273e01c8769a20c91c82b1c58c9e1c07d1deede268838649f4a6"
@@ -378,7 +354,7 @@
     "do_3h_od_poznania": "tak",
     "url": "https://sulecin.praca.gov.pl/strona-glowna/-/asset_publisher/2b5mQndPhYcU/content/informacja-w-sprawie-naboru-wnioskow-o-przyznanie-srodkow-kfs-na-finansowanie-kosztow-ksztalcenia-ustawicznego-w-2026-roku?p_r_p_assetEntryId=55997250",
     "pierwsze_wykrycie": "2026-10-28",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "b9dbe15aa15a24e33bfe6897509e141598116a881a8a3c4ac10c66dcd2afd0fe"
@@ -427,7 +403,7 @@
     "do_3h_od_poznania": "tak",
     "url": "https://kpfp.org.pl/oferta-finansowania/regionalny-fundusz-szkoleniowy/",
     "pierwsze_wykrycie": "2026-08-19",
-    "ostatnia_weryfikacja": "2026-12-03",
+    "ostatnia_weryfikacja": "2026-12-04",
     "nowy": false,
     "zmieniony": false,
     "content_hash": "7fc086c6a01de996f81b6af2dbde8b356a09a4aff0f2e352f7687f0b4d7ba588"

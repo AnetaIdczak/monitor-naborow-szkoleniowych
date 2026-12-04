@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T07:07:31+00:00",
+  "generated_at": "2026-12-04T14:50:27+00:00",
   "sources_total": 137,
   "sources_ok": 137,
   "sources_failed": 0,
-  "candidates_found": 570,
-  "items_verified": 17,
-  "items_total": 18,
+  "candidates_found": 562,
+  "items_verified": 16,
+  "items_total": 17,
   "new_items": 0,
-  "changed_items": 1,
-  "known_urls_before_run": 22,
+  "changed_items": 0,
+  "known_urls_before_run": 18,
   "errors": [
     {
       "source": "zlotow",
