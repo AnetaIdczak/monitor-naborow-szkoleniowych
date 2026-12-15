@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T23:24:07+00:00",
+  "generated_at": "2026-12-15T01:33:31+00:00",
   "sources_total": 137,
   "sources_ok": 137,
   "sources_failed": 0,
-  "candidates_found": 553,
+  "candidates_found": 551,
   "items_verified": 13,
   "items_total": 14,
-  "new_items": 0,
+  "new_items": 1,
   "changed_items": 0,
-  "known_urls_before_run": 16,
+  "known_urls_before_run": 14,
   "errors": [
     {
       "source": "zlotow",
@@ -33,12 +33,6 @@
       "operator": "Fundusze Europejskie dla Pomorza Zachodniego",
       "url": "https://www.ewt.gov.pl/strony/o-programach/programy-interreg-2021-2027/program-interreg-vi-a-meklemburgia-pomorze-przedniebrandenburgia-polska-2021-2027/",
       "error": "403 Client Error: Forbidden for url: https://www.ewt.gov.pl/strony/o-programach/programy-interreg-2021-2027/program-interreg-vi-a-meklemburgia-pomorze-przedniebrandenburgia-polska-2021-2027/"
-    },
-    {
-      "source": "slaskie_fgsa_psf",
-      "operator": "Fundusz Górnośląski S.A.",
-      "url": "https://fgsa.pl/5-15-pur/",
-      "error": "404 Client Error: Not Found for url: https://fgsa.pl/uslugi/dotacje/dotacje-dla-firm/rozwoj-kompetencji-pracownikow-msp-poprzez-uslugi-rozwojowe/5-15-pur/"
     }
   ]
 }
