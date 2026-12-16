@@ -1,15 +1,27 @@
 {
-  "generated_at": "2026-12-15T01:33:31+00:00",
+  "generated_at": "2026-12-16T17:20:18+00:00",
   "sources_total": 137,
-  "sources_ok": 137,
-  "sources_failed": 0,
-  "candidates_found": 551,
-  "items_verified": 13,
+  "sources_ok": 132,
+  "sources_failed": 5,
+  "candidates_found": 528,
+  "items_verified": 11,
   "items_total": 14,
   "new_items": 1,
   "changed_items": 0,
   "known_urls_before_run": 14,
   "errors": [
+    {
+      "source": "ocwp_automatyzacja",
+      "operator": "Ostrowskie Centrum Wspierania Przedsiębiorczości",
+      "url": "https://automatyzacja.ocwp.org.pl/rekrutacja/",
+      "error": "HTTPSConnectionPool(host='automatyzacja.ocwp.org.pl', port=443): Max retries exceeded with url: /rekrutacja/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='automatyzacja.ocwp.org.pl', port=443) at 0x7c5e4054da90>, 'Connection to automatyzacja.ocwp.org.pl timed out. (connect timeout=25)'))"
+    },
+    {
+      "source": "inse_goz",
+      "operator": "Instytut Nauk Społeczno-Ekonomicznych",
+      "url": "https://goz.inse.pl/aktualnosci/",
+      "error": "HTTPSConnectionPool(host='goz.inse.pl', port=443): Max retries exceeded with url: /aktualnosci/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goz.inse.pl', port=443) at 0x7c5e4054df90>, 'Connection to goz.inse.pl timed out. (connect timeout=25)'))"
+    },
     {
       "source": "zlotow",
       "operator": "PUP Złotów",
@@ -26,13 +38,49 @@
       "source": "fe_zachodniopomorskie",
       "operator": "Fundusze Europejskie dla Pomorza Zachodniego",
       "url": "https://www.ewt.gov.pl/strony/o-programach/programy-interreg-2021-2027/program-interreg-brandenburgia-polska-2021-2027/",
-      "error": "403 Client Error: Forbidden for url: https://www.ewt.gov.pl/strony/o-programach/programy-interreg-2021-2027/program-interreg-brandenburgia-polska-2021-2027/"
+      "error": "HTTPSConnectionPool(host='www.ewt.gov.pl', port=443): Max retries exceeded with url: /strony/o-programach/programy-interreg-2021-2027/program-interreg-brandenburgia-polska-2021-2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ewt.gov.pl', port=443) at 0x7c5e4054c690>, 'Connection to w"
     },
     {
       "source": "fe_zachodniopomorskie",
       "operator": "Fundusze Europejskie dla Pomorza Zachodniego",
       "url": "https://www.ewt.gov.pl/strony/o-programach/programy-interreg-2021-2027/program-interreg-vi-a-meklemburgia-pomorze-przedniebrandenburgia-polska-2021-2027/",
-      "error": "403 Client Error: Forbidden for url: https://www.ewt.gov.pl/strony/o-programach/programy-interreg-2021-2027/program-interreg-vi-a-meklemburgia-pomorze-przedniebrandenburgia-polska-2021-2027/"
+      "error": "HTTPSConnectionPool(host='www.ewt.gov.pl', port=443): Max retries exceeded with url: /strony/o-programach/programy-interreg-2021-2027/program-interreg-vi-a-meklemburgia-pomorze-przedniebrandenburgia-polska-2021-2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ewt.gov.pl', port=443) at"
+    },
+    {
+      "source": "slaskie_fgsa_psf",
+      "operator": "Fundusz Górnośląski S.A.",
+      "url": "https://fgsa.pl/uslugi/dotacje/dotacje-dla-firm/rozwoj-kompetencji-pracownikow-msp-poprzez-uslugi-rozwojowe/",
+      "error": "HTTPSConnectionPool(host='fgsa.pl', port=443): Max retries exceeded with url: /uslugi/dotacje/dotacje-dla-firm/rozwoj-kompetencji-pracownikow-msp-poprzez-uslugi-rozwojowe/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='fgsa.pl', port=443) at 0x7c5e4054ed50>, 'Connection to fgsa.pl timed out. "
+    },
+    {
+      "source": "slaskie_arl_psf",
+      "operator": "Agencja Rozwoju Lokalnego S.A.",
+      "url": "https://burszansa.pl/",
+      "error": "429 Client Error: Too Many Requests for url: https://burszansa.pl/"
+    },
+    {
+      "source": "slaskie_arl_psf",
+      "operator": "Agencja Rozwoju Lokalnego S.A.",
+      "url": "https://burszansa.pl/aplikuj/",
+      "error": "429 Client Error: Too Many Requests for url: https://burszansa.pl/aplikuj/"
+    },
+    {
+      "source": "slaskie_inkubator_psf",
+      "operator": "Śląski Inkubator Przedsiębiorczości",
+      "url": "https://uslugirozwojowe.parp.gov.pl/",
+      "error": "HTTPSConnectionPool(host='uslugirozwojowe.parp.gov.pl', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='uslugirozwojowe.parp.gov.pl', port=443) at 0x7c5e403f1950>, 'Connection to uslugirozwojowe.parp.gov.pl timed out. (connect timeout=25)'))"
+    },
+    {
+      "source": "wm_kai_info_bur",
+      "operator": "Krajowa Agencja Informacyjna INFO",
+      "url": "https://operator-msp.kai-info.eu/",
+      "error": "HTTPSConnectionPool(host='operator-msp.kai-info.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='operator-msp.kai-info.eu', port=443) at 0x7c5e4054e490>, 'Connection to operator-msp.kai-info.eu timed out. (connect timeout=25)'))"
+    },
+    {
+      "source": "wm_instytutbs_bur",
+      "operator": "Instytut Badawczo-Szkoleniowy",
+      "url": "https://operator-msp.instytutbs.eu/",
+      "error": "HTTPSConnectionPool(host='operator-msp.instytutbs.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='operator-msp.instytutbs.eu', port=443) at 0x7c5e4054e350>, 'Connection to operator-msp.instytutbs.eu timed out. (connect timeout=25)'))"
     }
   ]
 }
