@@ -1,93 +1,15 @@
 {
-  "generated_at": "2026-12-28T16:40:33+00:00",
+  "generated_at": "2026-12-30T14:10:07+00:00",
   "sources_total": 137,
-  "sources_ok": 124,
-  "sources_failed": 13,
-  "candidates_found": 492,
-  "items_verified": 12,
-  "items_total": 13,
+  "sources_ok": 137,
+  "sources_failed": 0,
+  "candidates_found": 540,
+  "items_verified": 13,
+  "items_total": 14,
   "new_items": 1,
   "changed_items": 0,
-  "known_urls_before_run": 14,
+  "known_urls_before_run": 13,
   "errors": [
-    {
-      "source": "wup_poznan",
-      "operator": "WUP Poznań",
-      "url": "https://wuppoznan.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='wuppoznan.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='wuppoznan.praca.gov.pl', port=443) at 0x7f583e140f50>, 'Connection to wuppoznan.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "poznan",
-      "operator": "PUP Poznań",
-      "url": "https://poznan.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='poznan.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='poznan.praca.gov.pl', port=443) at 0x7f583e27bd90>, 'Connection to poznan.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "chodziez",
-      "operator": "PUP Chodzież",
-      "url": "https://chodziez.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='chodziez.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='chodziez.praca.gov.pl', port=443) at 0x7f583e27b110>, 'Connection to chodziez.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "czarnkow",
-      "operator": "PUP Czarnków",
-      "url": "https://czarnkow.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='czarnkow.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='czarnkow.praca.gov.pl', port=443) at 0x7f583e140b90>, 'Connection to czarnkow.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "gniezno",
-      "operator": "PUP Gniezno",
-      "url": "https://gniezno.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='gniezno.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='gniezno.praca.gov.pl', port=443) at 0x7f583e142710>, 'Connection to gniezno.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "gostyn",
-      "operator": "PUP Gostyń",
-      "url": "https://gostyn.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='gostyn.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='gostyn.praca.gov.pl', port=443) at 0x7f583e1411d0>, 'Connection to gostyn.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "grodzisk",
-      "operator": "PUP Grodzisk Wielkopolski",
-      "url": "https://grodziskwielkopolski.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='grodziskwielkopolski.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='grodziskwielkopolski.praca.gov.pl', port=443) at 0x7f583e141810>, 'Connection to grodziskwielkopolski.praca.gov.pl timed out. ("
-    },
-    {
-      "source": "jarocin",
-      "operator": "PUP Jarocin",
-      "url": "https://jarocin.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='jarocin.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='jarocin.praca.gov.pl', port=443) at 0x7f583e142350>, 'Connection to jarocin.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "kalisz",
-      "operator": "PUP Kalisz",
-      "url": "https://kalisz.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='kalisz.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='kalisz.praca.gov.pl', port=443) at 0x7f583e141310>, 'Connection to kalisz.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "kepno",
-      "operator": "PUP Kępno",
-      "url": "https://kepno.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='kepno.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='kepno.praca.gov.pl', port=443) at 0x7f583e142990>, 'Connection to kepno.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "kolo",
-      "operator": "PUP Koło",
-      "url": "https://kolo.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='kolo.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='kolo.praca.gov.pl', port=443) at 0x7f583e143110>, 'Connection to kolo.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "konin",
-      "operator": "PUP Konin",
-      "url": "https://konin.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='konin.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='konin.praca.gov.pl', port=443) at 0x7f583e143750>, 'Connection to konin.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
-    {
-      "source": "koscian",
-      "operator": "PUP Kościan",
-      "url": "https://koscian.praca.gov.pl/strona-glowna",
-      "error": "HTTPSConnectionPool(host='koscian.praca.gov.pl', port=443): Max retries exceeded with url: /strona-glowna (Caused by ConnectTimeoutError(<HTTPSConnection(host='koscian.praca.gov.pl', port=443) at 0x7f583e143d90>, 'Connection to koscian.praca.gov.pl timed out. (connect timeout=25)'))"
-    },
     {
       "source": "zlotow",
       "operator": "PUP Złotów",
